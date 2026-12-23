@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite it."
+title: "Nighttime light, NO2 and regional output in the nickel regencies of Sulawesi and North Maluku, 2015-2025: data and code"
+type: dataset
+license: CC-BY-4.0
+version: "2.0"
+authors:
+  - family-names: Lasalewo
+    given-names: Trifandi
+    affiliation: Universitas Negeri Gorontalo
+  - family-names: Darmawan
+    given-names: Gumgum
+    affiliation: Universitas Padjadjaran
+keywords:
+  - nighttime light
+  - VIIRS
+  - Sentinel-5P
+  - nitrogen dioxide
+  - regional GDP
+  - nickel smelters
+  - Indonesia
+repository-code: "https://github.com/trifandilasalewo/nickel-nighttime-light-no2"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24329824
+    description: "Version 1.0. The DOI of version 2.0 is on its Zenodo page."

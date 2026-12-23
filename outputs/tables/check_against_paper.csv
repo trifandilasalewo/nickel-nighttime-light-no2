@@ -1,0 +1,28 @@
+result,computed,paper,match
+"Table 3: slope, nickel x light, GRDP",0.3256,0.326,True
+"Table 3: slope, nickel x light, B+C",0.7598,0.76,True
+"Table 3: elasticity, nickel hosts",0.4039,0.404,True
+"Table 3: elasticity, other industrial",0.0753,0.075,True
+"Table 3: elasticity, non-industrial",0.0404,0.04,True
+Table 4: regency trends,-0.1371,-0.137,True
+"Table 4: nickel x year effects, WCR p",0.0194,0.018,True
+"Table 5: estate share 2025, %",13.9173,13.9,True
+"Table 5: estate light, B+C",0.1293,0.129,True
+"Table 5: estate light, WCR p",0.0759,0.072,True
+"Table 6: RMSE, separate slopes",0.2572,0.257,True
+"Table 6: RMSE, dummy + light",0.3383,0.338,True
+"Table 6: p, separate slopes vs dummy",0.187,0.187,True
+Table S16: estate without residential pixels,0.1482,0.148,True
+"Table S17: NO2 excess, IMIP 2025",80.1515,80.2,True
+"Table S19: p, nickel, GRDP",0.0096,0.01,True
+"Table S20: nickel, 10 years, GRDP",0.5366,0.537,True
+"Table S20: nickel, 1 year, GRDP",0.0717,0.072,True
+"Table S21: overall accuracy, AI labels",0.8647,0.865,True
+"Table S21: kappa, first labels",0.6564,0.66,True
+"Regency NO2, B+C",0.1205,0.121,True
+"Figure 5: rest of host, year +3",0.7598,0.76,True
+"Figure 5: core light, year +3",1.7817,1.78,True
+Figure S2: smallest estimate,0.0743,0.0743,True
+Figure S3: significant models of 128,64.0,64.0,True
+"Figure S5: B+C share, year +3",15.6369,15.6369,True
+"Figure S6: log GRDP, year +3",0.2811,0.2811,True

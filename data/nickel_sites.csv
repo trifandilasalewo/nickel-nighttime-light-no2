@@ -1,0 +1,11 @@
+fid,host,facility,lon,lat,estate_lon,estate_lat,start_year,source
+NE1,Morowali,"IMIP, Bahodopi",122.1551372,-2.8295432,122.1551372,-2.8295432,2015,Global Energy Monitor
+NE2,Halmahera Tengah,"IWIP, Weda Bay (Lelilef)",128.0081471,0.4761609,128.0081471,0.4761609,2020,Global Energy Monitor
+NE3,Halmahera Selatan,"Harita Nickel, Kawasi (Obi)",127.4210337,-1.5614331,127.4210337,-1.5614331,2020,Global Energy Monitor
+NE4,Konawe,"VDNI / OSS, Morosi",122.419265,-3.907537,122.419265,-3.907537,2019,Global Energy Monitor
+NE5,Bantaeng,Huadi / Bantaeng Industrial Park,120.0567,-5.5633,120.0567,-5.5633,2018,"Google Maps, checked against satellite imagery"
+NS1,Kolaka,Antam Pomalaa smelter,121.592935,-4.179865,121.592935,-4.179865,1976,Global Energy Monitor
+NS2,Luwu Timur,"PT Vale, Sorowako",121.3575,-2.52028,121.378,-2.57,1978,"Town centre (lon, lat); plant position inferred from built-up data (estate_lon, estate_lat)"
+NS3,Halmahera Timur,"Antam FeNi, Tanjung Buli",128.285273,0.832508,128.285273,0.832508,2023,Global Energy Monitor
+NS4,Morowali Utara,"GNI, Bunta, Petasia Timur",121.4373,-2.0059,121.4373,-2.0059,2022,"Google Maps, checked against satellite imagery"
+NS5,Luwu,"Bumi Mineral Sulawesi, Bua",120.2367,-3.1328,120.2367,-3.1328,2024,"Google Maps, checked against satellite imagery"

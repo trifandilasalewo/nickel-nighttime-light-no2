@@ -1,0 +1,7 @@
+outcome,model,reference,wilcoxon_p
+lY,Nickel dummy x total light,Nickel dummy + total light,6.047375807725556e-07
+lY,Nickel dummy x total light,Nickel dummy,0.18699907744433875
+lY,Light in three pixel classes,Total light,0.5031583888513921
+lBC,Nickel dummy x total light,Nickel dummy + total light,8.952336919585031e-05
+lBC,Nickel dummy x total light,Nickel dummy,0.8207159484870375
+lBC,Light in three pixel classes,Total light,0.35812234964706335
